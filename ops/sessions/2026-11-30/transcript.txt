@@ -1,0 +1,217 @@
+Participants:
+  - Matthew McDowell-Sweet (UTC)
+  - rafa (UTC+1)
+  - Will Binns
+  - ComplexSy
+  - Josh c | UTC -4
+  - seref
+  - alex.eth | UTC-4/5
+
+---
+
+[Matthew McDowell-Sweet (UTC)]:
+Thanks, Rafa. So, yeah, well, just to... Just for a little bit of context, I'm just helping helping Rafa out running this kind of study track and research group within the protocol institute. So that's why I'm kind of speaking at the moment. But... Yeah. So I guess we're we're generally focused in, you know, like, how the influx of agents kind of affects organizations and businesses. I'm very excited to see the work that you've been doing and, like, the the the thinking behind it as well. You know? And I... Because for me, personally, like, when you start going to, like, the maximum extremes of, like, the span that an agent can operate at, how many you can paralyze, like, a lot of the conventional and traditional thinking and operating mythologies around businesses and organizations start to break. So very interested to see, yeah, what you're doing and and how you're thinking and and how we can kind of bring that back to bring that back to our own earth, I suppose. So I don't know if you just wanna kick off with the slides, and we can go from there, and then we can open up the floor. Do do you want to do questions as you go, or do you wanna kind of run through your materials and stuff, and then we can hold everything till the end? 
+
+[Will Binns]:
+Yeah. I think let's, let's try to hold it till the end. I'm gonna do, like, a drive through some slides. I'll try to be, somewhat quick, just so that we can have that time to to all kinda connect and see where that goes afterwards. But, yeah, let me go ahead and pull this up over here. Let me make sure that I can share my screen. Okay. Are you all able to see my screen? 
+
+[ComplexSy]:
+Yes. 
+
+[Matthew McDowell-Sweet (UTC)]:
+Yes. Yeah. 
+
+[Will Binns]:
+It's coming through. You see that first slide? 
+
+[ComplexSy]:
+Can you hear me? 
+
+[Will Binns]:
+Yes. I can. And can you all hear me? 
+
+[Matthew McDowell-Sweet (UTC)]:
+Yes. 
+
+[Josh c | UTC -4]:
+Yep. 
+
+[Will Binns]:
+Awesome. So let's... What's... Am I about to say something? Cool. Alright. So let's roll through this. So, thanks again for having me, especially Rafa for inviting me to this. My name is Will Bins. I'm the founder of Maru Aerospace, and our vision is to build systems that can still run hundreds, thousand years or more after we're gone. Obviously, that's like a really lofty goal here. So that's where I'm going to delve into how we're looking to achieve that by developing a protocol underneath this company. So just a little bit more about me. For the majority of my professional career, I've spent it working on protocols. Started out early with bitcoin.org, was a maintainer there. Also in Coinbase, not only just working primarily as a early team that launched Base, lots of layers of just in general protocols for business there across really big teams to ensure smooth operations. Outside of that, I'm also the editor for mastering Bitcoin and mastering Ethereum by Andreas Antonopoulos. On the side, I've also always been, at heart, a kid that just wanted to be an astronaut. At the same time, I also love to travel around the world. To go into the aerospace industry previously, you really had to settle in one location. It's not really possible to work remote, something that I love. But I think we're at a point now with the cost of getting things into space coming down, with our ability to accomplish technical feats becoming much more, I wouldn't say easy, but efficient, there are a lot more opportunities to build in this space. And I look at this kind of as the apex of my career, as a goal, wanting to enter into, this space, pun intended. I live in the Azores. It's a chain of islands 
+
+[seref]:
+Hi. 
+
+[Will Binns]:
+between North America and Europe, and that's where Maru is being built. I believe that, like, just kinda intersecting this with crypto, we've proven through Bitcoin, Ethereum, these other networks, these other protocols that we can transact massive amounts of volume, trillions of dollars of volume around the world on these systems that are distributed. And I feel like, at heart, a design that applies to other types of industries can also do that. And we now have very solid reference examples over the last decade. And so that's where I'm looking to enter into the space. We can see, like, with Bitcoin, it's something that continues to run with core developers, but the actual creator, for all we know, is is nowhere now. And so, like, Bitcoin, I believe, is gonna continue to run for decades even under, you know, the beginning of this combo threat of, you know, with with... Alongside crypt, cryptography and whatnot, I still feel that, we have a very core team of talented individuals around the world that will continue to develop the protocol alongside these types of agencik advancements that otherwise might put it under threat. So I only see that making these protocols like Bitcoin, Ethereum, and others more robust rather than actually stunting the growth of that. And so Maru started off as a white paper earlier in the year back in May and gradually have been working on this more and more, and I'm now on it full time. Also submitted an essay on it to the Long Now Foundation, which you all may have heard of through the Discord, and it's gonna be featured as an essay in the book of time next year. The story of building, you know, like, a a system that runs for a thousand years really starts, though, with a lot of equipment that's already, like, in hard to reach places, not only in space but here on Earth. In particular, for the business side of this protocol, that's actually where we're looking to monetize, here on Earth. Just using as an example, like, sensor networks in the ocean, wind farms, just to get a boat out there could cost, like, €35,000 or more a day. So that's, like, where I'm looking to monetize with Maru and take this protocol into an actual revenue generation opportunity by just even eliminating one of those visits by... On the software side of things, enabling one of those nodes, part of that network to continue to operate, creates an opportunity for us to go to market, in those types of settings. And so just continuing on about halfway through this deck, I'm gonna continue, to keep it quick. But the core idea with Maru is that, previously, we've built systems that assuming that somebody's always gonna be able to maintain them just from a computer science engineering standpoint that this is gonna be patched, continual development throughout the life of it. I believe that we can change this and start to think about systems, particularly at the intersection of systems with hard to reach hardware, that it's actually only gonna degrade from the moment that it's created. And so if we can actually use that decay as an advantage to enable it to continue to operate throughout that lifetime, we'll actually get a lot more use out of it rather than just an abrupt end, an abrupt termination point. And I think that in biology, there's constantly parts of our body that's in a state of decay, yet all of us are here together. And I feel like there's some parallels there that even in the context of Maru as I'm building it, still within the earliest days haven't even wrapped my mind around. But thinking about the biology of life and how we can also use that in a programmatic sense to extend the life of hardware that operates around us, particularly in hard to reach environments. And so, also, alongside this, like, building out a protocol now, I'm keeping it all open source because I think that this is something that is well beyond me, well beyond any team at Maru that will be working on it, so that it can become adaptable in various use cases, only, just in space, but also here on Earth. You know, just previously that example of the ocean being an example of a hard to reach environment. So right now, focusing on, if if you've spent time in, this this type of space, you might be familiar with the term triple modular redundancy. And it's essentially that you can have three voters that essentially work together and vote on the current state of an application or an operating environment. And the way that traditionally it works is that as that starts to decay and degrade, those voters will decrease. And so as it gets down to one, it will actually halt. You may go into what's known as, like, a safe mode type state or worse, just actual failure. With Maru, we're taking that same type of problem space and actually continuing it so that it works even when there's just one copy. And so, it doesn't run as well as three, but we're experimenting right now and looking to continue to innovate to progress that further. And so already, we're, like, approximately about a third more useful than the default TMR type setup. And that's also where we're looking to go to market initially is using that type of setup where when you have nodes across a sensor network in any type of, you know, earth type setting predominantly, we enable that type of voting structure to be able to operate more efficiently so that there's some form of agreement that eliminates what otherwise could be a really expensive service visit, on-site. So, just continuing on here. If you've gone into the paper itself, this previous side of Maru is just one layer. It's actually layer one. There's several different layers. And so, if you look at, how a system might operate over the span of, say, like, a thousand years, you're going to have to have a much more organized type stack to enable it to do that. On one hand, you're going to need some type of constitution, basically something that can be fixed in read only memory and is immutable. Secondly, you're going to need some type of legislation because of the fact knowing that you could have some forms of this state that could change or degrade. You need a system that can be able to rewrite itself. You'll also need some form of, review, perhaps like a judicial review where these proposed changes can check each other against this aforementioned constitution before it runs and also reject and or veto that. You'll also need a business, well, basically, your business logic, that intersect with these bylaws and policy. So there's some form of check and balance between them, almost like a contract or smart contract of sorts. And then you'll also need operating limits, like an honest limit where, particularly, like, in space, you you may have heard the term, bit flips where, essentially, just because you have machines that are in that type of harsh environment, radiation will affect them and cause the actual bits to flip, zeros to ones, etcetera, and change the way that it was actually programmed to operate. So this type of stack is set up to be able to accommodate that over a long span of time. But as I mentioned before, still in the very earliest days of this type of work and development. And so here you can see, like, just a visualization of the stack that I'm talking about and and kind of alongside those metaphors that I was using before, more technically how this would be able to be set up. Right now, and probably at least until, I'd say, maybe late spring, summer of next year, focusing only on layer one. Most importantly, one being able to just use a shrinking quorum across a sensor network is where I want to take Maru to be able to monetize to then be able to invest more in these other layers. For example, layer zero, like a formally verified interpreter, a really small kernel, that's something that takes a lot of time to build, and it's also really expensive to build and invest in. So that's why we're not just starting it, say, like a layer z where we're building a kernel. We're actually looking to try to go to market and focus on the business side of this protocol to help monetize and create additional revenue that we can invest in developing the other layers of the system. Just a few more slides. So in focusing on layer one, one of the first things we've done is look at, like, how can we actually increase, what's known as IRL, the innovation readiness level that, like, this idea is something that is in a state where it can potentially be used by some entities, institutions, and qualify for grants by having a higher innovation readiness level. And then secondly, TRL, what's known as a technical readiness level. How can we validate the technical readiness level by being able to show that alongside where we are with this idea, it's actually working in real types of environments? And so last month, we had a really cool opportunity. And and just as an aside, if you're interested in trying to run experiments, develop protocols in space, ESA has an OPSAT. And what that is is it's a satellite that's up in space right now that has time dedicated to it to be open to people like us running experiments. And so without that, for any one of us to build something that we wanted to get up into orbit, into space, you'd have to pay somebody privately, like an institution, like another company, which is very, very expensive, like tens of thousands of dollars. So just like a a side note, just for being here, this is a hack now. If you wanna do something in this space, pun intended, check out ESA's Opsat. It's just a simple form on their website, and it's a path for you to be able to actually trial that out. And so where that intersects back here to Maru, we were actually able to run-in orbit four times over the last few weeks. And in that, we're able to put our setup into play, be able to show that us running beyond the typical TMR setup was actually able to prove that it runs longer and is more efficient and actually shows where it can continue to operate well past these different scenarios where there's disagreement in the voting structure. Alongside that, also, we use that as an opportunity to increase our technical readiness level so that we can go to market with what normally would be really difficult potential businesses to try to connect with. So, like, in the third and fourth runs, one of the things that I did is I'm running on an ESA satellite. I'd like to run on a NASA satellite at some point. Well, you can go on GitHub and NASA's f prime framework, which they use to, like, run a helicopter on Mars. Also, their core flight system, which they use for all kinds of satellite, those are all open source. And so I pulled that in and then set it up to run-in the container on the ESA satellite and do these types of experiments so that now I literally honestly can say that we have shown where f prime has run-in orbit with Maru and CFS has run-in orbit with Maru, and that opens up these different types of conversations for me to be able to have to be able to go to market. And then the last part to this is the core of Maroo, the open core, is set up so that it can operate for what we call Maroo field, all of our terrestrial type deployments and applications, and Maroo flight, anything up in the sky and beyond in space. Because that's an open core, because it's the same quorum and voting structure that we just ran on the ESA satellite, that also helps me increase the technical readiness level so that I can go to market with these different partners that otherwise might be like, hey. Where has this been run before? It's kind of like that really hard challenge. You know, other entrepreneurs who are trying to break into industries of being able to show where that's been validated. And so this this is a quick one, but you can see here where, again, as we've run four times on the OPSAT, we were able to predict what we thought was gonna happen, and that actually happened. And just also as an aside, like, I know the debate around, like, how much, how little should we use Agensig tooling. None of this would have been possible, I don't think, if I wasn't able to use Agentsig tooling just based on the fact of velocity. Being able to prototype these things quickly, being able to get them in front of a review committee over at ESA, getting back to them same day. So, like, I still think you can be the chief, like, the the pilot of the plane, so to speak, but I highly recommend if you're not using just even the genetic tooling as, like, a supplement to what you're doing that at least you use it from, like, a review standpoint, something to question your assumptions. Like, even if you're driving straight in, like, running and and creating the majority of the code, like, use it as your check and balance there. And just a last aside there, I don't think AI is ever going to replace the business side of being able to create relationships, being able to, like, go to market. It's not going to... Like, no matter how good Chateauty, Claude Code, Gits, any other ones like Grok, etcetera, they're not gonna, like, make Acme company on the other side of the world pick up the phone and work for me. I don't think that's going to happen in the next decade, so to speak. Like, actual creating business, building human relationships, I think, will still need to be done by humans. And so that's where I think is the main challenge for Maru and what I'm building. And so, like, in developing, like, a protocol that's like a long running system, I think the slowest moving part of it that lasts across these different spans of time is going to be humans actually building relationships with humans to get Maru into more environments and settings. And so just lastly, like, today, working on layer one, doing failure reviews. Like, I can actually already run Maru. Like like, if I'm doing railroad sensor track type safety equipment, I can already use logs that have accumulated over many, many years to be able to show, like, how when you have those types of sensor failures where Maroo could potentially be useful there. And so that's part of my go to market is to try to unlock revenue predominantly in this layer one so that we can then focus on these other layers. And then just two more slides here. But, again, just... These are the kinda areas where I'm trying to focus. Predominantly, like, the ocean is where I'm working now, like, being here in the Azores. This is kind of a crossroads of of a lot of different types of deployments, industrial work for buoy networks and observatories. And so trying to focus on, like, eliminating these, like, day rate ship service visits is is one of the, key ones that, I'm looking to, get into. But still really early for Maru. We're also still pre revenue. It's mainly been on the innovation side, and it's only now coming into this upcoming month of December where, pretty much all in on business development. And so, yeah. That's it in a nutshell about Maru. Happy to answer really any questions about it or or any other aspects of my background just hand it over to anybody else that would like to speak. 
+
+[rafa (UTC+1)]:
+Yeah. I have a question, Will. You know, I'm kinda thinking about how this type of framework is applicable, not just beyond like hardware, but also like maintaining liveness in complex systems. And I'm kinda curious if you've given some thought to that and with your experience with Ethereum and Bitcoin, maybe you could talk a little bit about, you know, not graceful failure, but graceful graceful liveness, I would say, bridging between kinda like an error and also maintaining the system live. Is Is that something you've come across? Something you've given some thought to? 
+
+[Will Binns]:
+And... Well, let me know if I'm not going the right direction here with what you asked, but I think --. 
+
+[rafa (UTC+1)]:
+It's mostly just directional. I I don't know if I even used the right term. So 
+
+[Will Binns]:
+Well, I think what's been an enlightening experience for me, working in particular with Bitcoin and Ethereum and and just the, idea of nodes, this idea of consensus. And there's so many, I think, elements of that in all types of things that we do in life. And in the, in particular, like, as we look to develop protocols, I think of each user as like a node, but also as each instance of, an application running alongside a protocol or as part of the consensus mechanism itself as being an overall contributor to the health of the, system. So I feel like that for where we're at now where, I don't know how you all, if it's similar to me, but I I think about how we can start to build things that enable us to allow others to take our work to contribute to a greater whole in the form of being some type of node within that. And so it's it's abstract, but it's it's hard to describe. But I think that we're at that point now on so many different levels as, like, users of these systems, as developers in these systems, and also as, like, ideating around these systems. 
+
+[ComplexSy]:
+I have a question. 
+
+[Will Binns]:
+Yep. 
+
+[ComplexSy]:
+Thank you for the presentation. It was very interesting to hear. I have two questions. One on the sensors, data. Did you think about, fusion models to make sure that when the information reaches the kernel, it's, you know, unified across different sensors, monitoring different things. 
+
+[Will Binns]:
+Yeah. Absolutely. And so we started to experiment that with, our fourth ESA run where we essentially used a really small, CPU footprint. It was, like, only, I think, about one and a half percent of the CPU, but we were hashing the sensor data coming in. Because one of the things that happens in these types of degradation scenarios is, like, you might think that your buoy or this... Or whatever just more abstractly, whatever node out there that's accumulating some type of data is working properly because you're not seeing any type of error, but the actual sensor itself could be wrong. And so we look to hash that, and then part of our quorum is comparing that with the other independent voters so that we validate in in the aspect of, like, oceanography. Catching something like that, even if you never made a service visit, but months later where you realize you had this large amount of bad data is very costly to, like, unwind. So that's part of, like, our our fundamental core there is not only just the actual hardware failure itself, but, like, sensor glitches, bad sensors, dishonest sensors, stuff like that, polluting what would otherwise be, really valuable information that you're trying to get. 
+
+[ComplexSy]:
+Thank you. Thank you very much. 
+
+[Matthew McDowell-Sweet (UTC)]:
+Well, one thing I was wondering. So, 
+
+[Will Binns]:
+Yep. 
+
+[Matthew McDowell-Sweet (UTC)]:
+obviously, like, in more traditional software, like, there's kind of some play work... Playbooks and stuff for thinking about, like, technical debt. How hard is it to... Or even, like, in, like, asset management. Right? Like, you've got, like, depreciation modeling and stuff like that. How hard is it to kind of not... To deprogram, like, people from, like, those typical, like, assumptions and get to a place where, like, decay is just like a normal aspect of the system? Like, that feels like a very subtle distinction, but, like, something that's actually probably quite hard to overturn or get. 
+
+[Will Binns]:
+Yeah. And I think, to be honest, like, I think the... Terrestrially, it's hard to get away from because we can immediately, like, interact with these different applications to patch them. We have agents, like, patching things without even us being involved, but we, day to day, are high touch still with a lot of these systems. But my hope is that as we look to innovate in space particularly, it's not even a choice of whether we can do that just because of light delay on actually trying to send a command. Like, for example, just to even send a message out, to Voyager right now. It's, like, one light day. If you saw on the news, like, it's basically a whole light day now from us. And so if I wanted to just send one command to Voyager, I get it to do something. I have to wait a long time just to get feedback on that. And so there's no choice but to start to design to where it has to be able to make those decisions without somebody else being able to be involved. And so I think also, like, financial networks are probably, like, an example of something where because of the massive amounts of volume that's that's transacted, we should to, like, try to look to where the human is actually not the single point of failure, the person coming in with the emergency hot fix, type stuff. And so, short answer, though, on Earth, I I don't know yet. 
+
+[Matthew McDowell-Sweet (UTC)]:
+Thanks. So it just seems like you've almost got to balance, like, making very convincing arguments for, like, short term resource allocation and then balance it with, oh, no. This won't... You won't really see the effects of this play out for, like, generations and generations, and then it's quite a big tension. 
+
+[Will Binns]:
+What's the... I forgot. What was it? Like, the... What's it? The the Ryman hypothesis. Wasn't it like the original proof was, like, 17,000,000 lines? And so just even... And, like, even, like, with weights for these different models. It's like they're so complex that even for a human to be able... Like, it... It's just not even possible for a human to be able to grok what's happening to be able to patch and contribute in that way. So maybe that in itself is kind of like a function of forcing the types of things that you're talking about, where we have, like, a core immutable design, like a set of parameters that will be executed upon. But as far as, like, into the weeds of, like, what that implementation looks like, it's going to be so complex that if you and I, like, have an IQ of 500, just by volume, we wouldn't be able to hold that much context to be able to even understand so many lines. So it's more like a design framework, I feel like. 
+
+[Matthew McDowell-Sweet (UTC)]:
+Thank you. 
+
+[ComplexSy]:
+I have a question on... If... Have you thought about running reinforcement learning environments inside the protocol. So where you can simulate based on the data that you gathered on the previous tests, multiple iterations, let's say. 
+
+[Will Binns]:
+I think that's a great, point and super interesting. Like, where I it has crossed my mind as something to do. It hasn't been my top priority, which at the moment is going to market, creating revenue. And I think just kind of as a aside there, I think that if you're building protocols for business, that that's kind of like the heartbeat of the protocols. Like, can you get somebody to actually pay to support this? The technical side is becoming very easy, to achieve. But in terms of reinforcement learning, one reason why I haven't devoted too much time to that is I I know of at least one person that was doing reinforcement learning with their own kind of stack at home. And they actually started running into, like, Safeguard issues where they were getting kind of blocked, like, on on Cloud Code and whatnot. And so for me, since it's so critical, just the revenue side right now, I don't have to have this in that better state since I'm focusing on layer one placement right now. But for, like, kernel development, particularly, like, trying to have as small of a kernel as possible so that, you know, it could be replicated across all types of, like, FPGA type things within an actual machine. That's where I think it gets really interesting for Maru being able to run a long, long time. But, I won't be able to do that if there's not revenue. So, short answer, I would do it probably in another, phase of development. 
+
+[ComplexSy]:
+Sounds good. Makes sense. And 
+
+[rafa (UTC+1)]:
+This this kinda made me think of kinda like an idea of, like, if code got sufficiently efficient, then even, like, if I had an application, I could have, like, the full application, like, inside different components of the application. 
+
+[Will Binns]:
+Exactly. That's right. 
+
+[rafa (UTC+1)]:
+But, like, if if one piece of the application fails, then a different piece of the application could, like, pick it up. Kinda like how cells... Right? Like, one cell dies, another picks it up or whatnot. 
+
+[Will Binns]:
+Yes. Exactly. 
+
+[rafa (UTC+1)]:
+And it's it's kinda interesting to think about that from a hardware perspective where, like, what if what if your different sensors all had the entire OS of the system in it? So, like, if... Even if you... Even if half of the ship got destroyed, 
+
+[Will Binns]:
+Yeah. 
+
+[rafa (UTC+1)]:
+right, by a meteorite, then the other half of the ship could still, like, quote unquote, run. Right? No. So instead of instead of having a very protected core, right, which 
+
+[Will Binns]:
+Yes. That's that's it. You you got it completely. That's exactly what I'm I'm trying to talk about. Like, imagine... Yeah. Yeah. Exactly. Like, imagine... Just just really simply, imagine, like, the coffee maker has part of the quorum in it so that if another part of the spacecraft experiences an issue, there's all types of voting members of it that can help reinforce that the state is actually correct. So it... The smaller you can get it, the more places you can put it. 
+
+[rafa (UTC+1)]:
+What's really fascinating, like, because I... For example, the current protocol design that I've been thinking about is, like, has one hardcore. But in in terms of design, you you don't have to have one hardcore. You can have the propagation, which is quite fascinating to think about in terms of design. Like, it's just a different design. 
+
+[Will Binns]:
+Yeah. Exactly. And, like, just even think about it in your body. Like, let's say if you you cut your arm next to your elbow on a very granular level, there's very smart intelligence there. It's like, no, Rafa, don't grow an ear there when you're healing. Fix your elbow, the layers of that. And I think that type of strata is the same type of codification that I'm looking to achieve with those different layers that I was showing. 
+
+[ComplexSy]:
+So besides having conversations, what's... What would you say is the most limiting factor right now besides conversations and compute? 
+
+[Will Binns]:
+The most limiting, I mean, I think I'll be a little abstract here. And I'm sorry. I hope that's okay. I I think that the most limited thing is in myself and maybe for you all is just us as humans. We have to decide what gets the priority on our focus and time. And so right now, you can... Like, let's just imagine you have unlimited tokens on the best model. Like, what are you gonna work on right now that's gonna make the most impact for you to be able to move your vision closer to a reality. And I think in a lot of ways, like, us as humans, we we have incredible brilliance, but we also have, like, these these primal components to us that distract us. And it's just like a a a battle between good and evil between those two things. And so I think my main limiting thing is is probably growing my team to a larger size and us all being able to separate these different inputs into the most productive output that's going to help us build systems that last for the ages. So I think that's that's a bit abstract, but I I ultimately think every day there's just all kinds of, like, distraction coming in front of us. Like, we're in this very short term focused world where there's, like, vertical videos, advertisements, x feed, Discord messages, and it's all like, no. Don't think more than, like, thirty seconds right now. Like, fighting with, like, hey. Let's, like, lock in for thirty minutes and, like, work on what's the most important thing for the next thirty minutes. That's my biggest challenge. 
+
+[ComplexSy]:
+Thanks. 
+
+[Will Binns]:
+Yeah. 
+
+[rafa (UTC+1)]:
+One one question, Will, that maybe is kinda interesting. So you've been in tech for a little while. How would you describe, you know, thinking and protocols versus thinking like a product? So previously, you were definitely in the protocol design space, but now you're getting to the point that you need to that you almost need... You need to sell a product, so you need to tell a different story. 
+
+[Will Binns]:
+Yeah. 
+
+[rafa (UTC+1)]:
+Can you talk a little bit about that transition from protocol architecture and and planning into kinda like product thinking? 
+
+[Will Binns]:
+Yeah. So I think, like, the protocol side of it is, like, how do you... Well... And let's abstract it away. Like, you have an idea. How do you protocolize this idea so that, ideally, it can operate with as little input as... From you as possible? And, to me, that means that it can continue to scale up and handle more usage without you having to literally pedal, without you having to pick up the next brick and make the wall. That's really hard to do because you don't know what's gonna make people use it. And so it's just this constant, like, back and forth of, okay. I'm gonna iterate on the protocol side. Now I'm going to think about, like, how does this become a product that people can solve a problem with in their life. And so I think that, for me, it's best to keep the protocol side as simple as you can, as simple as possible, because it's going to get complicated by itself. The product side is where you can be more, where you can experiment more to see, like, the types of, problems that people are experiencing and look to intersect that with the, very basic form of the protocol, that you have. And so, in the aspect of, like, Bitcoin, I think we've seen that, where, you know, it's it's like a store of value. It's like a permissionless, ledger. It's like a trust system that, as you think about how that, permeates, then yields, like, these different types of, like, product ideas, supply chain, other forms of, like, commerce, like remittances and things like that. But, like, Bitcoin itself at its at its core is just this permissionless ledger that allows people to be able to trust one another and ascribe some type of unit of value as any type of exchange occurs, say, between two, addresses. And so, Ethereum, being Turing complete, I think, shows that you can get exponentially more applications on top of that. You can even get layers on top of Ethereum, where layer two has very similarly... Because under the same set of primitives, but even more applications. And so, I think it still starts, though, with a very simple, protocol, some type of, in the aspect of Ethereum, a state machine and looking at our computers in front of us, our our phones, etcetera, other devices. Just a simple, machine like that has been unlocked, like, all types of really complicated applications. So, I think predominantly, though, if you're looking at it from a revenue generating standpoint, I would try to think about, like, what aspect of the protocol, is going to be something that innately what people would would pay for, that allows some type of, transaction, to occur. Without that, I think it's still really cool and healthy to to, like, do research and experiment, kinda, like, riff on that. But, if there's no means of exchange, within a protocol, I think it makes it hard to then look to how you could develop a business with it. 
+
+[alex.eth | UTC-4/5]:
+Business. 
+
+[Will Binns]:
+And then I just also wanna comment. I saw, Matthew, you posted in the chat about analogs with bundling, and there's a phenomenon where the brain gets taken out and completely novel part adapts to replace it. Going back to Maru, very similarly, they... If you look it up on the Internet, there's, like, there was a study one time about, like, a person could speak two languages. And let's just say, hypothetically, I think it was, like, English and Spanish. They had, like, a a traumatic brain injury, and then they couldn't speak their foreign language, their native language, but they could still speak the second language that they learned. So, like, this other language is in another part of their brain, and it was able to be able to enable them to communicate with somebody else. So I thought that was really fascinating. And, again, it's like another parallel for how we can map and codify, like, software to be able to operate in the same way. 
+
+[Matthew McDowell-Sweet (UTC)]:
+Yeah. Well, I'd... I I remember coming across a lot of those cases. I've read the the massive, like, doorstopper book by Ian... Hold on. What's his second name? I can't think of his second name. But it's about... Yeah. He's just talking talking about, like, philosophy of the brain and stuff like that. And there's lots of cases where, you know, when it comes to cognition and, like, your theory of mind and stuff, you have, like, a traumatic injury to your brain. And then really weird stuff happens, and it just completely changes you as a person. And then you end up questioning a lot of the, you know, quite precious assumptions about, like, oh, I think this and that's what I am. And I think that we're starting to kind of have to confront some of those things with, like, these sorts of systems that we build. And it's like, it's quite jarring to try and reason from those perspectives when you're so used to not doing it. It's very cool. 
+
+[Will Binns]:
+Yeah. I see. 
+
+[Matthew McDowell-Sweet (UTC)]:
+So we've got five more minutes. I don't know if anyone's got any more last round of questions before we start to wrap up. 
+
+[rafa (UTC+1)]:
+Can you guys hear me? I've got one more question. So, Will, 
+
+[Will Binns]:
+Yep. 
+
+[rafa (UTC+1)]:
+so since you're working on kinda, like, the next generation of this, what do you think was the biggest maybe architectural paradigm change? Or maybe it was just a flaw in thinking of the previous design paradigm. Like, I'm just just kinda curious where you think the step changes or if it's maybe not a step change. It's... It's just like a natural evolution of the of the design. 
+
+[Will Binns]:
+So if we go back to to, like, say, like, the nineties and and kinda turn of the, century, like, we still had digital protocols there. Like, let's select TCP IP, for example. There is a very small group of people... Well, relatively small in the span of people on the planet that actually understood what TCP IP was, and it enabled a lot of what we experience now on the Internet to be in place. At the same time, you say, hey. What's the Internet? People are gonna get it. If you say, hey. What's TCP IP? A lot of people probably aren't gonna get it. And so as we've seen, since then, we've seen more, like, protocols come into place in the digital realm. I feel like Bitcoin is a really good example of one that has, become really easy for people to understand that this is, like, a protocol that enables people to be able to hold value and transact value, and, of course, people in the space, same thing with Ethereum. I think now that we have seen particularly Bitcoin and Ethereum be able to service foundations for such gigantic and extreme levels of scale and massive amounts of of transaction volume that we can look to say how we want to design new systems that use protocol design from the get go as, like, the bedrock and most formative state with which anything else arises. I think before the Internet, of course, we had all types of examples of protocols we could discuss. But I think by default, actually, as as as we talk about it, like, a protocol for business is is a is a protocol connected to the Internet, like, that that unites us, digitally, like, in in this type of form. So I feel like probably TCPIP, Bitcoin, Ethereum are are the key ones that you'd wanna look at for how you could kinda develop on that stage. So I've stuck with that. I I don't use, like, the, same type of voting, mechanisms, but, like, the whole idea of, like, quorum and stuff like that is is, like, it's descendant as in, crypto. 
+
+[Matthew McDowell-Sweet (UTC)]:
+Amazing. Cool. 
+
+[rafa (UTC+1)]:
+Right. 
+
+[Matthew McDowell-Sweet (UTC)]:
+So we're at the... Probably at the point where we can close off unless anyone's got any more questions, comments we could squeeze in. Otherwise, I think we're pretty good. 
+
+[Will Binns]:
+I just wanted to say thanks, 
+
+[rafa (UTC+1)]:
+Yep. 
+
+[Will Binns]:
+everybody. Thanks, Rafa, and also Matthew and and anyone else that was here. Thanks for sharing your time, just to to hang out here today. 
+
+[Matthew McDowell-Sweet (UTC)]:
+Yep. 
+
+[rafa (UTC+1)]:
+Awesome. We'll make sure to send the meeting notes. And if you guys are around, I might add a couple a couple of reading meetings throughout the next couple weeks. And I know the holiday breaks are coming up, so it'll be more quiet time for reading and and thinking about this. If you know of people who are working on similar type of projects, protocol led development, and AI native tooling, please reach out to Matthew or myself. Have a great day, guys. 
+
+[Will Binns]:
+See you all. Take care. 
+
+[Matthew McDowell-Sweet (UTC)]:
+And, Kevin, love love that. 
+
+[Will Binns]:
+Bye.
