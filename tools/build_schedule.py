@@ -29,8 +29,13 @@ for i, slot in enumerate(SLOTS):
     if slot.get("carried_over"):
         S.insert(i, {**S[i - 1], "carried_from": SLOTS[i - 1]["date"]})
 assert len(S) == len(SLOTS), f"{len(S)} sessions but {len(SLOTS)} dates in slots.json"
+# A slot with "revisit": "<title>" also covers an earlier reading the group didn't get to.
+BY_TITLE = {r["title"]: r for t in T["themes"] for r in t["readings"]}
+for s_, slot in zip(S, SLOTS):
+    if slot.get("revisit"):
+        s_["revisit"] = BY_TITLE[slot["revisit"]]
 for s, slot in zip(S, SLOTS):
-    s.update(slot)
+    s.update({k: v for k, v in slot.items() if k != "revisit"})
     # every session starts 15:30 UTC for an hour unless its slot says otherwise ("start"/"end", HH:MM UTC)
     s["start_utc"] = f'{s["date"]}T{slot.get("start", "15:30")}:00Z'
     s["end_utc"] = f'{s["date"]}T{slot.get("end", "16:30")}:00Z'
@@ -93,6 +98,7 @@ for i, t in enumerate(T["themes"], 1):
         rows.append(f'<li><time datetime="{s["date"]}">{int(s["date"][8:])} {dt.date.fromisoformat(s["date"]).strftime("%b %Y")}</time>'
                     f'<span class="rd"><a href="{ea(s["url"])}">{e(s["title"])}</a> <span class="muted">{e(s["cite"])}</span>'
                     + (f'<br><span class="muted">Carried over from {label(s["carried_from"])}</span>' if s.get("carried_from") else "")
+                    + (f'<br><span class="muted">Carried over: <a href="{ea(s["revisit"]["url"])}">{e(s["revisit"]["title"])}</a>, {e(s["revisit"]["cite"])}</span>' if s.get("revisit") else "")
                     + (f'<br><span class="muted">Spot one {e(s["sighting"])}</span>' if s["sighting"] else "")
                     + (f'<br><span class="muted">Alongside: <a href="{ea(also["url"])}">{e(also["title"])}</a>, {e(also["cite"])}</span>' if also else "")
                     + f'</span><span class="ft">{feature_html(s)}</span></li>')
@@ -161,6 +167,7 @@ public = [{"date": s["date"], "start_utc": s["start_utc"], "end_utc": s["end_utc
            **({"sighting": "Spot one " + s["sighting"]} if s["sighting"] else {}),
            **({"also_read": {k: s["also_read"][k] for k in ("title", "url", "cite")}} if s.get("also_read") else {}),
            **({"carried_over_from": s["carried_from"]} if s.get("carried_from") else {}),
+           **({"revisit": {k: s["revisit"][k] for k in ("title", "url", "cite")}} if s.get("revisit") else {}),
            "feature": s["feature"], "feature_short": short_feature(s["feature"]),
            **({"links": s["links"]} if s.get("links") else {})} for s in S]
 (ROOT / "sessions.json").write_text(json.dumps(public, ensure_ascii=False, indent=1) + "\n")
@@ -196,6 +203,7 @@ for s in S:
     d = s["date"].replace("-", "")
     desc = (f"Theme {s['theme']}\n\nReading: {s['title']} ({s['cite']})\n{s['url']}\n"
             + (f"Carried over from {label(s['carried_from'])}.\n" if s.get("carried_from") else "")
+            + (f"\nCarried over: {s['revisit']['title']} ({s['revisit']['cite']})\n{s['revisit']['url']}\n" if s.get("revisit") else "")
             + (f"\u201c{s['quote']}\u201d\n" if s["quote"] else "")
             + (f"\nSpot one {s['sighting']}\n" if s["sighting"] else "")
             + (f"\nAlongside: {s['also_read']['title']} ({s['also_read']['cite']})\n{s['also_read']['url']}\n" if s.get("also_read") else "")

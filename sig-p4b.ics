@@ -7,7 +7,7 @@ X-WR-CALNAME:Protocols for Business
 X-WR-CALDESC:Biweekly sessions of the Protocol Institute's Protocols for Business research group
 BEGIN:VEVENT
 UID:sig-p4b-20261102@protocol-institute
-DTSTAMP:20261020T194423Z
+DTSTAMP:20261118T110137Z
 DTSTART:20261102T153000Z
 DTEND:20261102T173000Z
 SUMMARY:Protocols for Business · Governing AI Agents
@@ -27,7 +27,7 @@ URL:https://protocolsforbusiness.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:sig-p4b-20261116@protocol-institute
-DTSTAMP:20261020T194423Z
+DTSTAMP:20261118T110137Z
 DTSTART:20261116T153000Z
 DTEND:20261116T163000Z
 SUMMARY:Protocols for Business · Patterns and problems in multiagent syst
@@ -49,7 +49,7 @@ URL:https://protocolsforbusiness.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:sig-p4b-20261130@protocol-institute
-DTSTAMP:20261020T194423Z
+DTSTAMP:20261118T110137Z
 DTSTART:20261130T153000Z
 DTEND:20261130T163000Z
 SUMMARY:Protocols for Business · Patterns and problems in multiagent syst
@@ -72,29 +72,30 @@ URL:https://protocolsforbusiness.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:sig-p4b-20261214@protocol-institute
-DTSTAMP:20261020T194423Z
+DTSTAMP:20261118T110137Z
 DTSTART:20261214T153000Z
 DTEND:20261214T163000Z
 SUMMARY:Protocols for Business · Generative AI at Work
 DESCRIPTION:Theme I. Working alongside agents\n\nReading: Generative AI at
   Work (Brynjolfsson\, Li & Raymond\, Quarterly Journal of Economics\, 202
- 5)\nhttps://doi.org/10.1093/qje/qjae044\n“Less experienced and lower-sk
- illed workers improve both the speed and quality of their output\, while 
- the most experienced and highest-skilled workers see small gains in speed
-  and small declines in quality.”\n\nSpot one piece of an expert’s jud
- gement that a tool or template now hands to newcomers.\n\nAlongside: Iron
- ies of Automation (Bainbridge\, 1983)\nhttps://doi.org/10.1016/0005-1098(
- 83)90046-8\n\nFeature: Guest: Formal Protocol Theory SIG (Stigmergic AI S
- afety\, presented by Patrick Nast)\n\nJoin on the Protocol Institute Disc
- ord: https://discord.gg/xtbTKKDdTQ\nSyllabus: https://protocolsforbusines
- s.com/sessions/\nReading map: https://protocolsforbusiness.com/sessions/m
- ap/\nSessions are recorded.
+ 5)\nhttps://doi.org/10.1093/qje/qjae044\n\nCarried over: Patterns and pro
+ blems in multiagent systems (Anthropic\, 2026)\nhttps://www.anthropic.com
+ /research/multiagent-systems\n“Less experienced and lower-skilled worke
+ rs improve both the speed and quality of their output\, while the most ex
+ perienced and highest-skilled workers see small gains in speed and small 
+ declines in quality.”\n\nSpot one piece of an expert’s judgement that
+  a tool or template now hands to newcomers.\n\nAlongside: Ironies of Auto
+ mation (Bainbridge\, 1983)\nhttps://doi.org/10.1016/0005-1098(83)90046-8\
+ n\nFeature: Reading session: readings only\, no guest\n\nJoin on the Prot
+ ocol Institute Discord: https://discord.gg/xtbTKKDdTQ\nSyllabus: https://
+ protocolsforbusiness.com/sessions/\nReading map: https://protocolsforbusi
+ ness.com/sessions/map/\nSessions are recorded.
 LOCATION:Protocol Institute Discord · https://discord.gg/xtbTKKDdTQ
 URL:https://protocolsforbusiness.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:sig-p4b-20270111@protocol-institute
-DTSTAMP:20261020T194423Z
+DTSTAMP:20261118T110137Z
 DTSTART:20270111T153000Z
 DTEND:20270111T163000Z
 SUMMARY:Protocols for Business · Quorum Sensing in Bacteria
@@ -105,34 +106,33 @@ DESCRIPTION:Theme II. Natural coordination\n\nReading: Quorum Sensing in B
  n of cell density. The detection of a minimal threshold stimulatory conce
  ntration of an autoinducer leads to an alteration in gene expression.”\
  n\nSpot one threshold that triggers action in your team without anyone de
- ciding.\n\nFeature: Guest: Distributed Robotics Group (Decentralized Robo
- t Markets)\n\nJoin on the Protocol Institute Discord: https://discord.gg/
- xtbTKKDdTQ\nSyllabus: https://protocolsforbusiness.com/sessions/\nReading
-  map: https://protocolsforbusiness.com/sessions/map/\nSessions are record
- ed.
+ ciding.\n\nFeature: Reading session: readings only\, no guest\n\nJoin on 
+ the Protocol Institute Discord: https://discord.gg/xtbTKKDdTQ\nSyllabus: 
+ https://protocolsforbusiness.com/sessions/\nReading map: https://protocol
+ sforbusiness.com/sessions/map/\nSessions are recorded.
 LOCATION:Protocol Institute Discord · https://discord.gg/xtbTKKDdTQ
 URL:https://protocolsforbusiness.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:sig-p4b-20270125@protocol-institute
-DTSTAMP:20261020T194423Z
+DTSTAMP:20261118T110137Z
 DTSTART:20270125T153000Z
 DTEND:20270125T163000Z
 SUMMARY:Protocols for Business · Robustness in bacterial chemotaxis
 DESCRIPTION:Theme II. Natural coordination\n\nReading: Robustness in bacte
  rial chemotaxis (Alon\, Surette\, Barkai & Leibler\, Nature\, 1999)\nhttp
  s://doi.org/10.1038/16483\n\nSpot one feedback loop that keeps something 
- steady however the conditions around it change.\n\nFeature: Case pitches:
-  one paragraph each\n\nJoin on the Protocol Institute Discord: https://di
- scord.gg/xtbTKKDdTQ\nSyllabus: https://protocolsforbusiness.com/sessions/
- \nReading map: https://protocolsforbusiness.com/sessions/map/\nSessions a
- re recorded.
+ steady however the conditions around it change.\n\nFeature: Reading sessi
+ on: readings only\, no guest\n\nJoin on the Protocol Institute Discord: h
+ ttps://discord.gg/xtbTKKDdTQ\nSyllabus: https://protocolsforbusiness.com/
+ sessions/\nReading map: https://protocolsforbusiness.com/sessions/map/\nS
+ essions are recorded.
 LOCATION:Protocol Institute Discord · https://discord.gg/xtbTKKDdTQ
 URL:https://protocolsforbusiness.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:sig-p4b-20270208@protocol-institute
-DTSTAMP:20261020T194423Z
+DTSTAMP:20261118T110137Z
 DTSTART:20270208T153000Z
 DTEND:20270208T163000Z
 SUMMARY:Protocols for Business · Reverse Engineering of Biological Comple
@@ -140,17 +140,16 @@ SUMMARY:Protocols for Business · Reverse Engineering of Biological Comple
 DESCRIPTION:Theme II. Natural coordination\n\nReading: Reverse Engineering
   of Biological Complexity (Csete & Doyle\, Science\, 2002)\nhttps://doi.o
  rg/10.1126/science.1069981\n\nSpot one small shared core that lets many d
- ifferent teams or products plug in.\n\nFeature: Tooling demo: hardness te
- ch and swarm orchestration infrastructure\n\nJoin on the Protocol Institu
- te Discord: https://discord.gg/xtbTKKDdTQ\nSyllabus: https://protocolsfor
- business.com/sessions/\nReading map: https://protocolsforbusiness.com/ses
- sions/map/\nSessions are recorded.
+ ifferent teams or products plug in.\n\nFeature: Case pitches: one paragra
+ ph each\n\nJoin on the Protocol Institute Discord: https://discord.gg/xtb
+ TKKDdTQ\nSyllabus: https://protocolsforbusiness.com/sessions/\nReading ma
+ p: https://protocolsforbusiness.com/sessions/map/\nSessions are recorded.
 LOCATION:Protocol Institute Discord · https://discord.gg/xtbTKKDdTQ
 URL:https://protocolsforbusiness.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:sig-p4b-20270222@protocol-institute
-DTSTAMP:20261020T194423Z
+DTSTAMP:20261118T110137Z
 DTSTART:20270222T153000Z
 DTEND:20270222T163000Z
 SUMMARY:Protocols for Business · The Filing Cabinet
@@ -170,7 +169,7 @@ URL:https://protocolsforbusiness.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:sig-p4b-20270308@protocol-institute
-DTSTAMP:20261020T194423Z
+DTSTAMP:20261118T110137Z
 DTSTART:20270308T153000Z
 DTEND:20270308T163000Z
 SUMMARY:Protocols for Business · The Log: What every software engineer sh
@@ -193,7 +192,7 @@ URL:https://protocolsforbusiness.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:sig-p4b-20270322@protocol-institute
-DTSTAMP:20261020T194423Z
+DTSTAMP:20261118T110137Z
 DTSTART:20270322T153000Z
 DTEND:20270322T163000Z
 SUMMARY:Protocols for Business · The Ethnography of Infrastructure
@@ -202,16 +201,17 @@ DESCRIPTION:Theme III. Emissions\n\nReading: The Ethnography of Infrastruc
  s.sagepub.com/doi/10.1177/00027649921955326\n“It also is frequently mun
  dane to the point of boredom\, involving things such as plugs\, standards
  \, and bureaucratic forms.”\n\nSpot one rule you only noticed when it b
- roke.\n\nFeature: Open guest slot: offer a talk\n\nJoin on the Protocol I
- nstitute Discord: https://discord.gg/xtbTKKDdTQ\nSyllabus: https://protoc
- olsforbusiness.com/sessions/\nReading map: https://protocolsforbusiness.c
- om/sessions/map/\nSessions are recorded.
+ roke.\n\nFeature: Guest: Distributed Robotics Group (Decentralized Robot 
+ Markets)\n\nJoin on the Protocol Institute Discord: https://discord.gg/xt
+ bTKKDdTQ\nSyllabus: https://protocolsforbusiness.com/sessions/\nReading m
+ ap: https://protocolsforbusiness.com/sessions/map/\nSessions are recorded
+ .
 LOCATION:Protocol Institute Discord · https://discord.gg/xtbTKKDdTQ
 URL:https://protocolsforbusiness.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:sig-p4b-20270405@protocol-institute
-DTSTAMP:20261020T194423Z
+DTSTAMP:20261118T110137Z
 DTSTART:20270405T153000Z
 DTEND:20270405T163000Z
 SUMMARY:Protocols for Business · Aviation Safety Reporting System: progra
@@ -231,7 +231,7 @@ URL:https://protocolsforbusiness.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:sig-p4b-20270419@protocol-institute
-DTSTAMP:20261020T194423Z
+DTSTAMP:20261118T110137Z
 DTSTART:20270419T153000Z
 DTEND:20270419T163000Z
 SUMMARY:Protocols for Business · Form 8-K: General Instructions
@@ -240,17 +240,17 @@ DESCRIPTION:Theme III. Emissions\n\nReading: Form 8-K: General Instruction
  rm8-k.pdf\n“A report pursuant to Item 1.05 is to be filed within four b
  usiness days after the registrant determines that it has experienced a ma
  terial cybersecurity incident.”\n\nSpot one event your business must an
- nounce\, and the deadline it must meet.\n\nFeature: Open guest slot: offe
- r a talk\n\nJoin on the Protocol Institute Discord: https://discord.gg/xt
- bTKKDdTQ\nSyllabus: https://protocolsforbusiness.com/sessions/\nReading m
- ap: https://protocolsforbusiness.com/sessions/map/\nSessions are recorded
- .
+ nounce\, and the deadline it must meet.\n\nFeature: Tooling demo: hardnes
+ s tech and swarm orchestration infrastructure\n\nJoin on the Protocol Ins
+ titute Discord: https://discord.gg/xtbTKKDdTQ\nSyllabus: https://protocol
+ sforbusiness.com/sessions/\nReading map: https://protocolsforbusiness.com
+ /sessions/map/\nSessions are recorded.
 LOCATION:Protocol Institute Discord · https://discord.gg/xtbTKKDdTQ
 URL:https://protocolsforbusiness.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:sig-p4b-20270503@protocol-institute
-DTSTAMP:20261020T194423Z
+DTSTAMP:20261118T110137Z
 DTSTART:20270503T153000Z
 DTEND:20270503T163000Z
 SUMMARY:Protocols for Business · Report of the President’s Commission o
@@ -270,7 +270,7 @@ URL:https://protocolsforbusiness.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:sig-p4b-20270517@protocol-institute
-DTSTAMP:20261020T194423Z
+DTSTAMP:20261118T110137Z
 DTSTART:20270517T153000Z
 DTEND:20270517T163000Z
 SUMMARY:Protocols for Business · The Self-Designing High-Reliability Orga
@@ -291,7 +291,7 @@ URL:https://protocolsforbusiness.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:sig-p4b-20270531@protocol-institute
-DTSTAMP:20261020T194423Z
+DTSTAMP:20261118T110137Z
 DTSTART:20270531T153000Z
 DTEND:20270531T163000Z
 SUMMARY:Protocols for Business · Final Report on the accident on 1st June
@@ -310,7 +310,7 @@ URL:https://protocolsforbusiness.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:sig-p4b-20270614@protocol-institute
-DTSTAMP:20261020T194423Z
+DTSTAMP:20261118T110137Z
 DTSTART:20270614T153000Z
 DTEND:20270614T163000Z
 SUMMARY:Protocols for Business · Loss of Thrust in Both Engines After Enc
@@ -333,7 +333,7 @@ URL:https://protocolsforbusiness.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:sig-p4b-20270628@protocol-institute
-DTSTAMP:20261020T194423Z
+DTSTAMP:20261118T110137Z
 DTSTART:20270628T153000Z
 DTEND:20270628T163000Z
 SUMMARY:Protocols for Business · Columbia Accident Investigation Board Re
@@ -351,7 +351,7 @@ URL:https://protocolsforbusiness.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:sig-p4b-20270712@protocol-institute
-DTSTAMP:20261020T194423Z
+DTSTAMP:20261118T110137Z
 DTSTART:20270712T153000Z
 DTEND:20270712T163000Z
 SUMMARY:Protocols for Business · The Toyota Group and the Aisin Fire
@@ -370,7 +370,7 @@ URL:https://protocolsforbusiness.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:sig-p4b-20270726@protocol-institute
-DTSTAMP:20261020T194423Z
+DTSTAMP:20261118T110137Z
 DTSTART:20270726T153000Z
 DTEND:20270726T163000Z
 SUMMARY:Protocols for Business · End-to-End Arguments in System Design
@@ -390,7 +390,7 @@ URL:https://protocolsforbusiness.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:sig-p4b-20270809@protocol-institute
-DTSTAMP:20261020T194423Z
+DTSTAMP:20261118T110137Z
 DTSTART:20270809T153000Z
 DTEND:20270809T163000Z
 SUMMARY:Protocols for Business · Managing in an Age of Modularity
@@ -409,7 +409,7 @@ URL:https://protocolsforbusiness.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:sig-p4b-20270823@protocol-institute
-DTSTAMP:20261020T194423Z
+DTSTAMP:20261118T110137Z
 DTSTART:20270823T153000Z
 DTEND:20270823T163000Z
 SUMMARY:Protocols for Business · Algorithms at Work: The New Contested Te
@@ -430,7 +430,7 @@ URL:https://protocolsforbusiness.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:sig-p4b-20270906@protocol-institute
-DTSTAMP:20261020T194423Z
+DTSTAMP:20261118T110137Z
 DTSTART:20270906T153000Z
 DTEND:20270906T163000Z
 SUMMARY:Protocols for Business · WHO Surgical Safety Checklist
@@ -450,7 +450,7 @@ URL:https://protocolsforbusiness.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:sig-p4b-20270920@protocol-institute
-DTSTAMP:20261020T194423Z
+DTSTAMP:20261118T110137Z
 DTSTART:20270920T153000Z
 DTEND:20270920T163000Z
 SUMMARY:Protocols for Business · Agent Payments Protocol (AP2)
@@ -469,7 +469,7 @@ URL:https://protocolsforbusiness.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:sig-p4b-20271004@protocol-institute
-DTSTAMP:20261020T194423Z
+DTSTAMP:20261118T110137Z
 DTSTART:20271004T153000Z
 DTEND:20271004T163000Z
 SUMMARY:Protocols for Business · Reengineering Work: Don’t Automate\, O
@@ -492,7 +492,7 @@ URL:https://protocolsforbusiness.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:sig-p4b-20271018@protocol-institute
-DTSTAMP:20261020T194423Z
+DTSTAMP:20261118T110137Z
 DTSTART:20271018T153000Z
 DTEND:20271018T163000Z
 SUMMARY:Protocols for Business · 14 CFR Part 5\, Safety Management System
@@ -514,7 +514,7 @@ URL:https://protocolsforbusiness.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:sig-p4b-20271101@protocol-institute
-DTSTAMP:20261020T194423Z
+DTSTAMP:20261118T110137Z
 DTSTART:20271101T153000Z
 DTEND:20271101T163000Z
 SUMMARY:Protocols for Business · On Consensus and Humming in the IETF (RF

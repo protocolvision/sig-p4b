@@ -26,19 +26,20 @@
  },
  {
   "date": "2026-12-14",
-  "feature": "Guest: Formal Protocol Theory SIG (Stigmergic AI Safety, presented by Patrick Nast)"
+  "revisit": "Patterns and problems in multiagent systems",
+  "feature": "Reading session: readings only, no guest"
  },
  {
   "date": "2027-01-11",
-  "feature": "Guest: Distributed Robotics Group (Decentralized Robot Markets)"
+  "feature": "Reading session: readings only, no guest"
  },
  {
   "date": "2027-01-25",
-  "feature": "Case pitches: one paragraph each"
+  "feature": "Reading session: readings only, no guest"
  },
  {
   "date": "2027-02-08",
-  "feature": "Tooling demo: hardness tech and swarm orchestration infrastructure"
+  "feature": "Case pitches: one paragraph each"
  },
  {
   "date": "2027-02-22",
@@ -50,7 +51,7 @@
  },
  {
   "date": "2027-03-22",
-  "feature": "Open guest slot: offer a talk"
+  "feature": "Guest: Distributed Robotics Group (Decentralized Robot Markets)"
  },
  {
   "date": "2027-04-05",
@@ -58,7 +59,7 @@
  },
  {
   "date": "2027-04-19",
-  "feature": "Open guest slot: offer a talk"
+  "feature": "Tooling demo: hardness tech and swarm orchestration infrastructure"
  },
  {
   "date": "2027-05-03",

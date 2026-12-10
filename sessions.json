@@ -64,8 +64,13 @@
    "url": "https://doi.org/10.1016/0005-1098(83)90046-8",
    "cite": "Bainbridge, 1983"
   },
-  "feature": "Guest: Formal Protocol Theory SIG (Stigmergic AI Safety, presented by Patrick Nast)",
-  "feature_short": "Guest: Formal Protocol Theory SIG"
+  "revisit": {
+   "title": "Patterns and problems in multiagent systems",
+   "url": "https://www.anthropic.com/research/multiagent-systems",
+   "cite": "Anthropic, 2026"
+  },
+  "feature": "Reading session: readings only, no guest",
+  "feature_short": "Reading session"
  },
  {
   "date": "2027-01-11",
@@ -77,8 +82,8 @@
   "cite": "Miller & Bassler, 2001",
   "quote": "Quorum sensing bacteria produce and release chemical signal molecules called autoinducers that increase in concentration as a function of cell density. The detection of a minimal threshold stimulatory concentration of an autoinducer leads to an alteration in gene expression.",
   "sighting": "Spot one threshold that triggers action in your team without anyone deciding.",
-  "feature": "Guest: Distributed Robotics Group (Decentralized Robot Markets)",
-  "feature_short": "Guest: Distributed Robotics Group"
+  "feature": "Reading session: readings only, no guest",
+  "feature_short": "Reading session"
  },
  {
   "date": "2027-01-25",
@@ -90,8 +95,8 @@
   "cite": "Alon, Surette, Barkai & Leibler, Nature, 1999",
   "quote": "",
   "sighting": "Spot one feedback loop that keeps something steady however the conditions around it change.",
-  "feature": "Case pitches: one paragraph each",
-  "feature_short": "Case pitches"
+  "feature": "Reading session: readings only, no guest",
+  "feature_short": "Reading session"
  },
  {
   "date": "2027-02-08",
@@ -103,8 +108,8 @@
   "cite": "Csete & Doyle, Science, 2002",
   "quote": "",
   "sighting": "Spot one small shared core that lets many different teams or products plug in.",
-  "feature": "Tooling demo: hardness tech and swarm orchestration infrastructure",
-  "feature_short": "Tooling demo"
+  "feature": "Case pitches: one paragraph each",
+  "feature_short": "Case pitches"
  },
  {
   "date": "2027-02-22",
@@ -142,8 +147,8 @@
   "cite": "Star, American Behavioral Scientist 43(3), 1999",
   "quote": "It also is frequently mundane to the point of boredom, involving things such as plugs, standards, and bureaucratic forms.",
   "sighting": "Spot one rule you only noticed when it broke.",
-  "feature": "Open guest slot: offer a talk",
-  "feature_short": "Open guest slot"
+  "feature": "Guest: Distributed Robotics Group (Decentralized Robot Markets)",
+  "feature_short": "Guest: Distributed Robotics Group"
  },
  {
   "date": "2027-04-05",
@@ -168,8 +173,8 @@
   "cite": "U.S. Securities and Exchange Commission",
   "quote": "A report pursuant to Item 1.05 is to be filed within four business days after the registrant determines that it has experienced a material cybersecurity incident.",
   "sighting": "Spot one event your business must announce, and the deadline it must meet.",
-  "feature": "Open guest slot: offer a talk",
-  "feature_short": "Open guest slot"
+  "feature": "Tooling demo: hardness tech and swarm orchestration infrastructure",
+  "feature_short": "Tooling demo"
  },
  {
   "date": "2027-05-03",
