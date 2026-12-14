@@ -1,0 +1,465 @@
+Participants:
+  - rafa (UTC+1)
+  - Matthew McDowell-Sweet (UTC)
+  - ComplexSy
+  - 🙊Jenna Dixon | utc-5
+  - Robert Peake | UTC+1
+  - Ben
+
+---
+
+[rafa (UTC+1)]:
+There you go. Hey, Jenna. Hey. So today is gonna be a bit of a reading session. Super chill. Key question that we're gonna talk about is kinda... It's been a little while since we touched on this discussion, but we're we're gonna be coming back to an old conversation from almost a year ago, which is thinking about who benefits from using AI at work? What does it look like to be an AI native employee, and how are business models changing? One provocation for today is to think about the definition of AI native. We had discussed many months ago and actually recently the Every published an essay that mentioned the same definition actually that we discussed here. I have yet to find the exact comment, but we defined AI native as an organization that benefits from each model usage a while back. So each new model launch. So as basically AI capabilities mature, products and services and the business itself increase in value automatically. So kinda like if you are a SaaS organization and the speed of your product improves each time there's... Oh, here. Let's see here or in this thread over here. Oh, the second... Yeah. I'll get you... I'll get the PDF of that. I have it somewhere. 
+
+[ComplexSy]:
+Thanks. 
+
+[rafa (UTC+1)]:
+The... We're... So that's kind of the provocation for today. So we can go ahead and read for the next fifteen minutes. I'll find the link to the second article as well for those who want to, which talks about the ironies of automation. I think that Robert has already read this, and I will find it. There it is. There we go. 
+
+[ComplexSy]:
+Best of luck, 
+
+[rafa (UTC+1)]:
+So 
+
+[ComplexSy]:
+the grant app, by the way. 
+
+[rafa (UTC+1)]:
+what? 
+
+[ComplexSy]:
+I said best of luck for the grant applications, by the way. 
+
+[rafa (UTC+1)]:
+Oh, yeah. As well. Yeah. Matthew is gonna be representing the protocols for business, and we have Spencer who's gonna be applying 
+
+[Matthew McDowell-Sweet (UTC)]:
+What? 
+
+[rafa (UTC+1)]:
+for the distributed robotic tour. 
+
+[ComplexSy]:
+Sounds awesome. 
+
+[rafa (UTC+1)]:
+Okay. So with that being said, yeah, we'll meet back up in maybe for... Maybe in fifteen minutes or so. So that would be on the fifty three. Okay. Go ahead. Okay. Maybe we can start we can start at the bottom. Jenna, do you wanna go first? Oh, you're on silent, but not sure if you wanna talk. 
+
+[🙊Jenna Dixon | utc-5]:
+Yeah. Yeah. The the YAC collective is mostly I'm in listen mode. And yet, of course, I've been thinking about all this to real... So I'll I'll just take a quick spin and then hand it to Robert if that's that's makes sense to you. 
+
+[rafa (UTC+1)]:
+Yeah. Just go for it. 
+
+[🙊Jenna Dixon | utc-5]:
+You know, what I observe in my own working world is just this real barbell, you know, extreme hostility and extreme adoption. I'm sure everybody feels the same way. And what I'm pretty sure is gonna happen is lots of amazing things are gonna happen, but the rest of us, as I said in my little post, is, you know, mostly we're gonna get shitty PE funded chatbots. Like, the the bulk of it's gonna be a lot of shitty experiences. And and then there's the whole problem of capture. Who who really is controlling what's inside the black box is just continues to plague me. I'll post the link there. 
+
+[rafa (UTC+1)]:
+I'm kinda curious. 
+
+[🙊Jenna Dixon | utc-5]:
+Go ahead. 
+
+[rafa (UTC+1)]:
+One one question for you. Since you've been using AI, do you feel like you're... Do you feel, I guess, that your skills are going up or down? 
+
+[🙊Jenna Dixon | utc-5]:
+I think it's the wrong question, Rafa. Honestly, it's like, I never did any of this before. And starting two weeks ago, I'm like an I... IOS app maker. 
+
+[rafa (UTC+1)]:
+Yeah. 
+
+[🙊Jenna Dixon | utc-5]:
+So, you know, I've been using software for decades, 
+
+[rafa (UTC+1)]:
+Yeah. 
+
+[🙊Jenna Dixon | utc-5]:
+and... But it was always this barrier. Venkat's been posting about this. There's always been this barrier. I had to find somebody to add something make something that I might think was a good idea. And the unlock is just huge. Right? Like, now if I have an idea, I can just make it myself. The other big thing that I'm thinking about for a lot of us who've been messing around this year is making something that you're gonna use, just you. It's so fun and easy and, like, cool. But making something that someone else is gonna use is just a whole big other thing that has all the problems of any tool adoption. You know? Nobody likes having their tools changed. I was one of the few that was, you know, when it was PageMaker turned into QuarkXpress, like, fine. Waited a little while and then jumped. When then QuarkXpress started losing InDesign, there was a point where, like, okay. I'll jump. Most people hold on to their current tool with their... Till they're... You know, till it has to be pried out. What's that line? Pried out of their cold, dead hands. So this new tool adoption is one of the things that we're we're facing. And it does feel like there's some groups, some companies 
+
+[rafa (UTC+1)]:
+Mhmm. 
+
+[🙊Jenna Dixon | utc-5]:
+where either by force, you know, what's his name? Toby Letke, the the Shopify guy. 
+
+[rafa (UTC+1)]:
+Yeah. 
+
+[🙊Jenna Dixon | utc-5]:
+You know, just, hey. We're all gonna hold hands and jump into this big new pond together. 
+
+[rafa (UTC+1)]:
+Mhmm. 
+
+[🙊Jenna Dixon | utc-5]:
+I'm wondering how many people snickered behind his back and were, you know, resistant versus most of them were like, yeah. Let's... You know, they hired for the kinds of people who are happy to change tools. 
+
+[rafa (UTC+1)]:
+Yeah. 
+
+[🙊Jenna Dixon | utc-5]:
+I know the naval architecture firm that I'm working with has been an interesting case of mostly slow adoption or a murky adoption. Like, people are using all the stuff all the time, but the management doesn't want to get out ahead of that and be responsible about how how people are using it. So that's been my own personal case study. I don't wanna take too much time, though. So anything else before I pass to Robert? No. I guess I'll pass. There you go. 
+
+[Robert Peake | UTC+1]:
+No. That's not too much time. I really enjoyed hearing your hearing your thoughts and getting different opinions on all of this and points of view because I think, yeah, I'm pretty, pretty deep deep into this very particular world. So, yeah, this is what I'm thinking about and working on most days with clients. I can't really address the the macro level of what's going on here, but my world has been kind of individual and team effectiveness stuff based on cognitive sort of principles. So between that and a deep tech background, it's kinda like I can help people with these kinds of things that are going on, the deskilling, the the ironies of automation and everything that spills out of that. So, yeah, Cambridge was was... We kinda backed into it, actually, from my own experience of what I call the trust the trust trap, which I think those of you that were on the Protocol Institute symposium, I think I whipped through that very briefly, the kind of the trap that leads to to deskilling and then pegging your cognitive load and all that kind of stuff. I thought the... Yeah. I thought the other article was interesting in that it cuts against some of the... Well, it's... I had to position it in relation to some of the other research I've seen. So educationally, the research is showing that you need an an effort first approach to learn anything. Right? If you simply reach for the tool first, you're not investing in a learning experience. But that if you go to that effort sort of first in in a learning challenge of any kind and then use a generative model like ChatGPT to supplement that, you can actually get kind of better results. This was interesting in that it was just sort of heads up automatic help for something that seems pretty transactional. Like, there's a fairly set, you know, sequence of moves, and then then trained that on an expert that knows how to carry out those moves. So I guess I viewed this a little more like sort of heads up chess hints rather than a learning experience for the customer service customer service agents. And I think that's maybe one of the big differentiators in this. But very interesting that juniors juniors gained and seniors didn't much. It feels like behavioral convergence to me, right, which would kinda make sense that, you know, that a model trained statistically on whatever those expert moves are would converge. Right? That that the the best would get worse or little benefit. And so, anyway, so that's, I think, more interesting evidence and food for thought around true experts in that... In their domains, potential descaling, and then the boost the boost that you can get when you're not an expert in that domain or the perceived one, maybe, until potentially you reach you reach a point where where you hit a wall. So, yeah, all of that is kinda kind of nice to revisit some of this and continue musing on what what to do at the individual and team level to make this an adoption of tool that is human friendly and actually realizes some of the gains because there's still just a ton of ton of studies out there showing really poor really poor ROI after adoption for this kind of stuff. So that's me. And I don't have a linear I don't have a linear thing here. So, Rapa, do you wanna either go or pick the next person? 
+
+[rafa (UTC+1)]:
+Yeah. I think that... So I have a couple different reactions to this. One was like, I am wondering if AI is... The use of AI... I'm just gonna say some random thoughts. Is uncovering or or highlighting a different type of skill that didn't have the opportunity necessarily to be as expressed previously, like a knowledge worker music instrument type of thing. Because I definitely think that there are people who have an affinity for AI usage and simply seem to be able to whisper to the LLM and get, like, a lot of, like, work out of it. And so the challenge that I have with reading these articles is that I feel like they have... They don't account or they they don't seem to account with the with the change of capability. So for example, my daughter doesn't know how to use phone numbers and will never really probably know how to use phone numbers, like, besides... Like, very, very high level. Like, my parents, like, used to memorize phone numbers. And I wonder if what we're seeing is a transition where some capabilities become obsolete, but a new set of capabilities with a new set of capability winners of redefinition of talent potentially comes into play. And so that's one one general thought. The other thought that I have is that the the... I think the the risk of automation is very serious, but everybody that I know that uses AI in in what I would call serious play mode seem to be broadening and deepening their capabilities because the archival... The archived information goes far deeper than potentially we might we might think about initially. So for example, in the example here of generative AI at work, they're arguing that, you know, entry level workers and mid tier workers have better management of moderately rare, you know, things, and they're absorbing best practices, but the top tier people aren't really learning that much. And I'm just wondering whether top tier people, they're maybe... They're not digging deep enough or inquiring in the model deep enough to learn from other horizontal best practice that's outside their immediate resolution kind of playbook. I'm not a 100% sure, but I do I do... And it does make me wonder. And I do think that there are groups of people who maintain thought autonomy while using AI. I was creating, like, a pitch deck for the escrow project, then it gave me, like, some bad advice. And I was like, I think you're wrong. You know, here's my argument why you're wrong. Prove me wrong. And then and then the argument that it tried to prove me wrong was not really compelling. So I did made a unilateral decision to to do something different and investigate, like, a different thread of information. So I'm not a 100% convinced of the capability issue on those two different levels. I guess I feel ambivalent about it. I... I'm not sure. I... And then I also added a note here in terms of, like, the definition of AI native. And one of the things that I think stood out for me is, like, there are some people who seem to be... Seem to have richer expressions of their creativity and their output. I hate to be a neoliberal, but I'm... Okay. I'll I'll stick with the productivity paradigm here. They tend to be more productive with each additional model output that comes up. And the the... And I do think that there's there's two different things. One, you can get better at your job because a model comes out. But another one is you can have more than linear returns with each additional model. So for example, for me, when the first model came out, I I was able to do better security checks on smart contracts and do better smart contract architecture. And now with the model that came out, I'm actually in the process of developing something like, you know, like, production and a software a software application in production combining, you know, LLM streaming and smart contracts. So, like, it feels to me, at least in my anecdotal experience, that with each model that comes out, I'm getting multiple... Multiplier level kinda, like, opportunity of expression of my work that wasn't achievable previously. And I and I think... And I do know some people who were using AI a couple years ago and kinda got... I don't know if stuck was, but they didn't necessarily update their assumptions about what the model could do. And so they're not necessarily, like, doing much many... Much more different things and asking the same types of questions that they were two or three years ago. So those are just some of the thoughts. I'll pass it on to Matt... Matthew. 
+
+[Matthew McDowell-Sweet (UTC)]:
+Cool. Thank you. I think potentially the most interesting thing for me about this is that it was based on GPT-three. 
+
+[rafa (UTC+1)]:
+Yeah. Yeah. I was reading the paper, and I was like I was like, damn. Like, I can't believe this is, like, in GPT-three. Like, I wonder. Like, we're at Astra 6.3, you know, on on on, Ultra Max. You know? 
+
+[Matthew McDowell-Sweet (UTC)]:
+Yeah. And I... I'd, yeah, I just don't know, like, if you were to imagine a scenario where they'd rerun this study with kind of the the the frontier outputs or, you know, the frontier capabilities that we have now. I just don't... I'm not sure. I I don't know whether the effect we'd see similar effects but stronger, whether it be exactly the same effect, or whether it be, like, completely different. Because I do think there is quite a distinct difference between assessing the impact of something purely based on, like, eligible output, you know, like resolutions per hour versus something like... And this isn't even AI. Right? So 
+
+[rafa (UTC+1)]:
+I just I just feel like it's kinda interesting. Like, if they had done this research this year, it wouldn't be how many conversations were improved. It'd be like how many conversations no longer happened, if that makes sense. It would be it'd be like a workflow replacement 
+
+[Matthew McDowell-Sweet (UTC)]:
+Yeah. 
+
+[rafa (UTC+1)]:
+study, 
+
+[Matthew McDowell-Sweet (UTC)]:
+Yes. 
+
+[rafa (UTC+1)]:
+not a not a workflow improvement study. And in a year from now, it might not be a workflow substitution. It might be, like, just a workflow elimination. Like, how many problems were eliminated, 
+
+[Matthew McDowell-Sweet (UTC)]:
+Yep. 
+
+[rafa (UTC+1)]:
+not automated. 
+
+[Matthew McDowell-Sweet (UTC)]:
+Yeah. And that... That's what kind of I was thinking about. So even if it's not from, like, a... You know, based on a... An LLM or a model like this. So in my day job, like, we're looking at the automation of meteorological forecasting. Right? And so there's certain products at the moment that are produced, you know, around the clock on a six hour basis. And if you introduce automated forecasting, it's like, oh, well, great. Well, you can get more forecasts on a six hour basis for, like, cheaper labor costs and all this sort of stuff. And... But then when you actually start to examine some of the outcomes and some of the workflows associated with it, you're like, well, you're not yoked to that existing paradigm of producing a four per every... Producing a forecast every six hours or whatever. Like, the question fundamentally changes. And, you know, a lot of the... I think a lot of the discourse around generative AI at work is, like, still asking the same question, and it's just not right. But then I'd, you know, I don't think it's really correct to go, well, you know, that's the complete end of labor, and we're all gonna live in this, like, utopian, like, UBI world. Like, there's... It's... It doesn't need to go as far as that. But I do... Yeah. The the... This was just, like, a very... This is a very confusing topic, which I think is probably the other big thing for me about this is, you know, maybe what's making it so hard to understand and navigate for everyone is that, you know, you get the the same kind of themes from rapid technological change that might happen over, like, two generations, except that they're happening in two years. You know? And there's just, like, a fundamental rate at which, you know, we can't really kind of... Things just get, like, sheared apart. We're kind of left to pick up the pieces. Yeah. And the the only other thing I was wondering about was it was for the the sort of people, I suppose, that tend to survive and thrive in this sort of environment. Like, I wonder... There's a real... I I really like the graphic here where they show the the five the five distributions. I wonder what would happen, like, if you had, I don't know, like, the big five, like, personality test traits. You know, I wonder if you could visualize, like, the sort of person that fits, you know, on the big five personality traits, like, what they... What they're best suited for, like, pre AI and, like, post AI, because I reckon you'd end up with very, very different people Kind of 
+
+[rafa (UTC+1)]:
+One one question, Matthew. 
+
+[Matthew McDowell-Sweet (UTC)]:
+evolutionary winning. Yeah. Go for it. 
+
+[rafa (UTC+1)]:
+What would... What... At your work, are you seeing a bifurcation already between, like, people using AI and not AI, like, in close quarters? Not, like, anecdotally. Like, are you seeing are you seeing, like, like, the k shape kinda, like, work environment? 
+
+[Matthew McDowell-Sweet (UTC)]:
+Yeah. I... It's... It... To me, it's very similar to it's very similar to, like, an... You know, like a... Just a, like, a long adoption curve. Like, we're still... You've got people that are, like, right at the forefront and are basically going outside of corporate IT environments to get the thing they want because they know they can get it in about five seconds. But then you but then you've got, you know, people that are kind of very much still just discovering, like, the, you know, the very kind of foundational capabilities of something like this. You know, take a complex document and produce a, you know, summary and then, you know, prompt it with a particular, like, literary style or whatever to get the thing that you want. And that being kind of like, wow. So it's a... It's pretty remarkable, the spread. But so... But it is like, you know, I I I do work at a large organization in the public sector, so I don't... That's probably not representative of what's happening everywhere. Yeah. That's pretty much all I've got. It was just quite a tricky thing to think about generally. 
+
+[ComplexSy]:
+Should I go next? 
+
+[Matthew McDowell-Sweet (UTC)]:
+Yes. Confirm. 
+
+[ComplexSy]:
+So thank you. It was great to hear all the comments, first of all. And it was also amazing to see that the older paper teaches stuff to the newer paper because I think that's exactly what's happening. And I agree. I mean, it was crazy to train GPT-three, and I don't think they digged enough in the... Into, you know, several layers, as you guys said, from Big five personality trait perspective that changes the whole way in which you measure and study effectiveness of of AI. Like, for instance, in into, you know, completing tasks or whatever. But, yeah, in in terms of the... Like, there are some internal and external factors that could both facilitate, you know, AI adoptions, I think. So I agree. Big five personality trait is one, but also aptitude towards AI has a huge impact in the way in which people cooperate and explain and, you know, the attitude that they have. I think the problem with this paper, the generative AI at work, is that as all the papers tries to do, which is what makes sense for the community, is to try to fit too much to the standards that have been created probably twenty years ago from companies. And, of course, it makes sense because it's a research, but I think we're now in a position to reframe how organizations make their employees use AI in the first place. So there might be an organizational structure that you can set that facilitates the effectiveness of AI adoption. So for instance, let's say you have a set of engineers and project and pipeline. And at some point of the project pipeline, you start to use that model for that specific objective. Or... Yeah. So you set some sorts of checkpoints. And, yeah, it's funny also that there is a linear relations... In the last that last thought, there is a linear relationship between, you know, age and, I would say, lower openness to experience, which it's something that comes also with cognitive decline, so it's expected. But, of course, in today's world, there is still the old linear relationship of age and power in companies. So you have the management board that is more reluctant at first to use AI adopter... Adoption. And up until someone shows them in a very nice way why it would make sense from a financial perspective. And so they turn on the situation. I think what's happening today is that everyone, like, in in their own way, turning their attention into this. And I think... I I don't know if you implied that in your question, Rafa, but I agree that some people are losing their skills as a consequence of it. They're not seeing the effort crunch that you need to see to to make an effort to complete the task or much less than they used to pre AI. That's my thoughts. Handed it over to Ben. 
+
+[Ben]:
+Hi, everybody. Well, I don't have a super organized ideas about these two papers, and I'm a little out of it this morning. I have a cold. But, yeah, about the ironies of automation, I mean, from skimming through it and talk... And talking about it with my AI, I... Like, my thoughts on that are that I I just think it's it's like a systems engineering problem, and this paper from 1983 is just an example of how you can fail to engineer the system correctly when you're automating things. And I think... Yeah. You know, human... Maintaining human skill and finding... I guess, moving humans around to where they act... And finding that frontier of where do they actually, you know, help the most. I think... I don't think that ever goes away when you automate. And I think to to view automation as an AI in general as this whiz bang magical thing that just does the thing for you and eliminates the need for the human, I just think it's sorely mistaken. And organizations that treat AI like that are probably just gonna end up falling behind in the long run versus it being a thing to, like, leverage human judgment in tricky, like, nuanced situations. And I guess in the second paper, I mean, I was thinking it makes total sense that the, you know, the more experienced operators ended up kind of regressing a little bit when they started to rely on the AI tool more because, you know, it's probably trained on their, you know, the outputs of the, you know, the most experienced operators and their and their judgments, but it's, like, the most common of their judgments. You know, if they're not feeding more... You know, capturing and feeding more judgment continuously into that AI agent, then it's it's just gonna go stale, and it's not gonna really help them that much in the long run because you have the, you know, the top people relying on it and basically regressing to the mean. You know? So I think in that instance, the most important thing is, like, they need feedback and that mechanisms to to be... You know, the tricky situations that the AI bot didn't handle very well, they need to feed those to the most experienced operators and collect feedback that goes back into tuning the bot. Then they need to have, like, you know, testing mechanisms and, like, like, sampling and testing mechanisms to keep human judgment in there. But I think none of that is insurmountable. I think that's just you have to design around capturing human judgment and understand that when you automate, that judgment is shifting, like, upstream into, like, more nuanced, like, cases. And I also think I also think part of that too is, like, as an organization or institution or trying to automate things, like, you know, you gotta dream big beyond, you know, one dimensional things like like our, you know, call success rate. You know? If if AI is opening up new capabilities and and helping you free up human, like, attentional bandwidth, like, you know, I think there... You gotta be you gotta be ambitious and try to think of, like, other things to optimize. You know? You know? And and, you know, evolve beyond, like, one dimensional optimization. What else? Yeah. It's kind of interesting trying to make a bot or talk about making a bot with, you know, kinda like lay... People with sort of a lay understanding of AI. That's kinda what this is reminding me of too. There's just... Yeah. It's interesting when people have this idea of, like, wanting to just make something that does everything automatically. But I just think if... I just think by looking at looking at AI as... In that... With that mindset is is just gonna do someone a disservice. Like, I think what... What's cool about AI is thinking with it, I think, and, you know, using it as something to give you more leverage in your thinking and in your your systems. But the idea of, like, setting it up and then detaching, I think you end up with a system that becomes less... You know, just kinda drifts and goes stale, and you you you... You're not gonna get the really compounding, like, cool benefits of applying this cool technology. So, yeah, I subscribe. 
+
+[Matthew McDowell-Sweet (UTC)]:
+Is it worth is 
+
+[Ben]:
+What? 
+
+[Matthew McDowell-Sweet (UTC)]:
+it is it is it worth going back to, like, what... Just on that, like, what AI native, like, actually kind of means? Because I know we've had, like, two or three definitions. I'm just wondering, like, if if if you or, like, if anyone else had a 
+
+[Ben]:
+Oh. 
+
+[Matthew McDowell-Sweet (UTC)]:
+a nice 
+
+[rafa (UTC+1)]:
+I I was just thinking... I mean, I don't have a good definition. Maybe maybe Claude, when the... When it reads all of our conversation today in that article is like, maybe it will have one. But I I was just realizing that part of the problem that I'm facing at work is that it's hard to stay motivated in a job where your project isn't sufficiently complicated 
+
+[Matthew McDowell-Sweet (UTC)]:
+I 
+
+[rafa (UTC+1)]:
+to extend with AI. So let me give you an example. Let's imagine I was... I'm not in a call data center, but if I was in a call data center, I feel a bit like potentially my job is solved. Maybe I'm overthinking this. Right? But I'm, like, I'm, like, in the work stream, which is getting... Which is potentially being outdated. So it it almost feels like CAD adoption, and I was, like, a drafter. And then when that happens, you have to move on to bigger projects in a way. Like, to to stay, like, interested and engaged. And I feel like maybe part of the AI native thing is that every person in your organization has to have sufficiently wide scope that the... That they can actually reap benefits from the model itself. I guess I'm just riffing here, but maybe maybe the size of the tasks on which organizations have been traditionally split are no longer fit for purpose in an AI native organization. Like, you just need, like, humongous scopes now. 
+
+[🙊Jenna Dixon | utc-5]:
+I have a question I'd like to throw out to the group related to that. To the extent that it's still stochastic, whenever I get something from one of my clankers or jetpacks, this sense of it's both amazing and can't be trusted never goes away. And when I'm handed something by... 
+
+[rafa (UTC+1)]:
+Yeah. 
+
+[🙊Jenna Dixon | utc-5]:
+That somebody else did, I at least need them to disclose that, right, which people don't always get. But even then, when they do, my my ability to parse what part of my suspicious brain, you know, how to dial in the fiddle the knob between trusting and suspicious, Still feels really hard. I'm just curious if people... You know, what's going on for other people related 
+
+[rafa (UTC+1)]:
+Yeah. 
+
+[🙊Jenna Dixon | utc-5]:
+to that. 
+
+[rafa (UTC+1)]:
+I've been delegating some of that evaluation to my AI itself. So almost like when someone hands me something that's like... That I suspect was not, like, handmade, I have AI parse it first, and then I invest. Does that make sense? 
+
+[🙊Jenna Dixon | utc-5]:
+Yeah. That does. The full... 
+
+[rafa (UTC+1)]:
+Like... 
+
+[🙊Jenna Dixon | utc-5]:
+Go the full circle. Just send it back. 
+
+[rafa (UTC+1)]:
+Yeah. Yeah. Because it's almost like it's too much effort. The evaluation itself is too much effort. So the the... My trust is concentrated in my own agent and context. So do I know where my tokens are coming from and what harness I am using? Yes. Do I know what other people are using and how their thought process is? No. So it's almost like it's almost like I'm trusting my agent to be skeptical for me, if that makes sense. 
+
+[ComplexSy]:
+I think the problem... 
+
+[Robert Peake | UTC+1]:
+Yeah. 
+
+[ComplexSy]:
+Yeah. Sorry. Robert, go ahead. 
+
+[Robert Peake | UTC+1]:
+Oh, I was just gonna say this is what one of the things we're differentiating. And the consulting work we're doing is is the difference between sort of outcomes and outputs or or deliverables, if you like. Right? And so AI producing something isn't the same thing as achieving an outcome or very rarely. Right? I mean, maybe some autonomous things 
+
+[rafa (UTC+1)]:
+Mhmm. 
+
+[Robert Peake | UTC+1]:
+that are sort of API integrated or whatever, you would say it's end to end, done done completely by AI. But that last bit, the human owning the outcome, right, and understanding contexts that AI never will within an organization in terms of socially or, you know, all kinds of directions 
+
+[Matthew McDowell-Sweet (UTC)]:
+That is correct. 
+
+[Robert Peake | UTC+1]:
+is still, you know, that that incremental last bit. And juniors, we're finding, don't have enough of an understanding of the working world to know even sometimes what work slop is. And fundamentally, that thing, the transference of the burden of the burden of checking, the burden of proof, if you like. I think it was Mark Twain who said, you know, I'm sorry this letter is so long. I didn't have time to make it shorter. 
+
+[Matthew McDowell-Sweet (UTC)]:
+Connect. 
+
+[Robert Peake | UTC+1]:
+Right? So not investing time, effort, and energy into, you know, sort of optimal fit of relevance is is a big issue. And these are all things I think we... When we talk about reskilling, right, Rafael, you were talking about, you know, for you, maintaining cognitive sovereignty is easy. But, you know, how does that happen repeatedly? You know? And how is that trained institutionally? Right? How do we get to an AI native generation where, yes, they may be giving up certain skills, but they also come into a workforce, you know, knowing how and when to trust and mistrust, you know, understanding more complex workflows and moving up the chain of thinking. Right? I mean, you were talking about what's automatable. I was calling this stuff transactional in nature. It's it's the... A lot of the how. So maybe a definition of an AI native organization is that they have tackled so much of the how. They're now thinking a lot more about the what, as in what should we do, and the why as in terms of why are we even doing this in the first place. But those are levels of thinking that are traditionally been managerial, right, or even leadership levels. So how do you hit the ground running with that kind of thinking if you haven't had your sort of nose to the grindstone on the how for a long time? Anyway, a bit of a bit of a a launch pad, I think, Jenna, from your your question of that differential entrusting. But that differential entrusting isn't going away, right, and and these stochastic systems at all. And they'll never have a neck to ring when things go wrong. Right? They'll never have accountability. As I said, you get fired for using AI poorly. The next person behind you is gonna use your your chair and your cloud subscription in the organization AI. You know, Claude does not get fired. So... Sorry, Syd. What were you gonna say? 
+
+[rafa (UTC+1)]:
+Yeah. It's really interesting. 
+
+[Matthew McDowell-Sweet (UTC)]:
+Isn't it a little bit 
+
+[rafa (UTC+1)]:
+Hey, Claude. Yeah. I just I just wanna know for the recording, Claude is never gonna get fired. Banger banger quote, Robert. 
+
+[Robert Peake | UTC+1]:
+Well, I guess that's what anthropic sick and accounting on too. Right? 
+
+[Matthew McDowell-Sweet (UTC)]:
+Well, there's there's there's there's leverage for that as well because, know, like, there was in... With some of the cybersecurity stuff that happened. You know, I've heard... You heard tales of, like, teenagers being locked up for, like, hacking a phone system, you know, as a as a kind of a... As a as a bit of a joke. Right? But if you point a, you know, a massively capable model at a, you know, big IT infrastructure and just say, whoops. You know, like, no one's... No one goes to jail for it. So there's, like, a bit of selective enforcement going on. But I was just wondering, like, on the... 
+
+[Robert Peake | UTC+1]:
+And they should. They should go to jail. I'm sorry. Just follow the elect... Follow the electricity is my point on the... On Hugging Face or any of them. It's like, if you can unplug it, you're responsible. 
+
+[Matthew McDowell-Sweet (UTC)]:
+Yeah. Yeah. Yeah. Yeah. Yep. Yep. No. I agree. And and it's kind of related because 
+
+[Robert Peake | UTC+1]:
+Sorry. 
+
+[rafa (UTC+1)]:
+I can... There... There's gonna be a there's gonna be a lot of 10 k reports being like, oh, we didn't know. You know? 
+
+[Matthew McDowell-Sweet (UTC)]:
+Yeah. 
+
+[Robert Peake | UTC+1]:
+Yeah. I mean, if you you 
+
+[Matthew McDowell-Sweet (UTC)]:
+Yeah. 
+
+[rafa (UTC+1)]:
+This... The new... The 2020 the 2027 scapegoat is definitely gonna be like, well, AI said it was a good idea. 
+
+[Robert Peake | UTC+1]:
+My god. 
+
+[Matthew McDowell-Sweet (UTC)]:
+Well, John Boyd has this idea of... Which I quite like, which is, like, people, ideas, and technology in that order. And I feel like with the trust thing, you know, we're very heavily indexing on the technology. And then, you know, maybe when we get to thinking about verification more formally, then we're kind of indexing on the ideas. And then maybe we're just gonna have to rediscover how to actually trust people again, but in a way that's distinct from the current era. 
+
+[rafa (UTC+1)]:
+I think it just goes back to following protocol. Like, if the technology cannot be held accountable, then the accountability sits with the humans following the protocol, which governs the technology. Like, at a nuclear power plant or, like, even in software, like, emergency situations. Like, an engineer is... Any individual engineer is not necessarily held responsible. They always rely on, like, engineering development protocols. Right? 
+
+[Robert Peake | UTC+1]:
+Yeah. Yeah. And and this is stems straight from... I mean, the... I think the two fundamental natures. One, it's always gonna be stochastic, so you can't trust it. But two, it's neither a colleague nor a tool. It's... I think... I really think of it as a counterparty. Right? You know? Venkat renaming it evil bot. Right? There's a reason for that to try and go against the psychology of, you know, of all the whole history of our evolution that we will ascribe intentionality 
+
+[rafa (UTC+1)]:
+Yeah. 
+
+[Robert Peake | UTC+1]:
+to things that talk to us, right, or that behave in ways that we do. And it's it's a big thing to fight against. 
+
+[ComplexSy]:
+Crazy discussions. Like, seriously. Thank you. 
+
+[rafa (UTC+1)]:
+I I gotta... 
+
+[ComplexSy]:
+I had a point. 
+
+[rafa (UTC+1)]:
+Sorry. I gotta drop, guys. But you can definitely continue chatting, and I'll see you guys in the New Year. I'll send out an email. Cheers. 
+
+[ComplexSy]:
+It's gonna jump. 
+
+[Matthew McDowell-Sweet (UTC)]:
+Yep. 
+
+[Robert Peake | UTC+1]:
+Thanks, Raf. 
+
+[🙊Jenna Dixon | utc-5]:
+Same. Thanks, everybody. 
+
+[ComplexSy]:
+New year. Okay. So my point was to Rafael's point, but he left. But it... It's fine. We can continue the discussion or drop if you want. 
+
+[Robert Peake | UTC+1]:
+I'm interested what you have to say. 
+
+[Matthew McDowell-Sweet (UTC)]:
+Yeah. Was 
+
+[Robert Peake | UTC+1]:
+Why why don't you close out for us, and then we can drop other here. 
+
+[ComplexSy]:
+I think it was a very interesting discussion to... Because it led to new framework of understanding things. And one point that I wanted to maybe bring it up in the next in the new year is was that there are, you know, levels of trust and levels of applicability 
+
+[Robert Peake | UTC+1]:
+Yeah. 
+
+[ComplexSy]:
+that you can only have, like, within a limited scope. So I, you know, I I think, you know, this leads to the point that there are frameworks that have been applied until today that are no longer going to be relevant, 
+
+[Robert Peake | UTC+1]:
+Yeah. 
+
+[ComplexSy]:
+and that changes completely the way in which we progress. 
+
+[Robert Peake | UTC+1]:
+Yeah. Yeah. Absolutely. That's great. Yeah. And I... And finding them as fast as possible. Right? 
+
+[ComplexSy]:
+Yeah. Yeah. But that would lead to massive change. 
+
+[Robert Peake | UTC+1]:
+To to to deploy them institutionally to help people. Yeah. Yeah. 
+
+[ComplexSy]:
+But that would mean that would mean that the most logical step is radical change, which is something that we're very not used to, 
+
+[Robert Peake | UTC+1]:
+Yeah. 
+
+[ComplexSy]:
+historically speaking, as fast. 
+
+[Robert Peake | UTC+1]:
+Yeah. Yeah. Yeah. 
+
+[ComplexSy]:
+So that's huge implications. It would mean firing people overnight. 
+
+[Robert Peake | UTC+1]:
+Yeah. Yeah. 
+
+[ComplexSy]:
+So, yeah, a bit evil. Yeah. 
+
+[Robert Peake | UTC+1]:
+Well, when I think of AI native, I think of a a generation coming behind us that will be fully native in the sense of having been born post, 
+
+[Matthew McDowell-Sweet (UTC)]:
+Okay. 
+
+[Robert Peake | UTC+1]:
+you know, post GPT three five or whatever and consider this as normal as we consider the Internet. So it's like, how do we serve how will we serve them for sake of, you know, humanity thriving? 
+
+[ComplexSy]:
+Yeah. I'm glad that I don't need to go through the studies right now because that would be the end of the studying. The effort learned is something that is probably the most precious and the most... Yeah. 
+
+[Robert Peake | UTC+1]:
+Yeah. 
+
+[ComplexSy]:
+So, 
+
+[Robert Peake | UTC+1]:
+Yeah. Agree. Agree. 
+
+[ComplexSy]:
+yeah, imagine if you're 10 and you just get access to Astra 6.3 monthly subscription. You're done. You... You're gonna make your homework. Come on. 
+
+[Robert Peake | UTC+1]:
+Yeah. Yeah. No. We absolutely have to have to have new models. No. You don't give them... Yeah. You don't give them the the the chainsaw. You don't give them the intellectual chainsaw when they're 10. You know? 
+
+[ComplexSy]:
+Exactly. Yeah. Yeah. But then when? Then when? At fifteen, 
+
+[Robert Peake | UTC+1]:
+Then when and how. Yeah. Yeah. Yeah. 
+
+[ComplexSy]:
+sixteen? Yeah. Exactly. So I don't know. So great combos. Thank you, guys. 
+
+[Robert Peake | UTC+1]:
+Totally. Great to good to catch up with you guys. Look forward to the next one. 
+
+[Matthew McDowell-Sweet (UTC)]:
+Thanks, 
+
+[ComplexSy]:
+Yeah. When is it gonna be? Do you know? 
+
+[Robert Peake | UTC+1]:
+Alright. Have a good one. 
+
+[Matthew McDowell-Sweet (UTC)]:
+O. I think it's the eleventh for January, I wanna say. I think it's the next one. 
+
+[ComplexSy]:
+January, 
+
+[Robert Peake | UTC+1]:
+Let me 
+
+[ComplexSy]:
+I think. 
+
+[Robert Peake | UTC+1]:
+Yep. January 11, same time. 
+
+[ComplexSy]:
+Okay. Well, enjoy your Christmas. 
+
+[Robert Peake | UTC+1]:
+Alright. Yeah. Have good good festivities. See you in the New Year. 
+
+[ComplexSy]:
+New Year. 
+
+[Robert Peake | UTC+1]:
+So
