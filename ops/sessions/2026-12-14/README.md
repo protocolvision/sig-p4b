@@ -1,7 +1,8 @@
 # Session of 14 December 2026 (reading session)
 
 Recording files from OpenRecapper, the recording bot on the Protocol Institute Discord, copied as published. 70 minutes, 6 speakers.
-Readings: *Generative AI at Work* (Brynjolfsson, Li and Raymond) and *Ironies of Automation* (Bainbridge).
+Readings: [*Generative AI at Work*](https://academic.oup.com/qje/article/140/2/889/7990658) (Brynjolfsson, Li and Raymond), [*Ironies of Automation*](https://static1.squarespace.com/static/644321e78cd2dd37613af33e/t/6694873f71612132a84371c7/1721009983702/Ironies+of+Automation_Bainbridge_1983.pdf) (Bainbridge),
+and Evan Armstrong's ["It's Bad to Be a Tool"](https://www.gettheleverage.com/p/its-bad-to-be-a-tool) (The Leverage, 13 December 2026) as the provocation.
 
 | File | What | Source |
 |---|---|---|
@@ -13,4 +14,4 @@ Readings: *Generative AI at Work* (Brynjolfsson, Li and Raymond) and *Ironies of
 Blyg post: `blyg-src/threads/session-2026-12-14.md`.
 
 The transcript is machine-made and unedited. Known mishearings: "Toby Letke" for Tobi Lütke, "descaling" for deskilling,
-"anthropic sick and accounting" (unclear), "Rapa" for Rafa. "Astra 6.3 on Ultra Max" is a joke model name, not a product.
+"anthropic sick and accounting" (unclear), "Rapa" for Rafa. The summary's "essay published by Every" is Evan Armstrong's "It's Bad to Be a Tool" in The Leverage.
